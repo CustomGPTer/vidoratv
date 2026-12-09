@@ -1,5 +1,7 @@
-Vidora TV 1.0.1
+Vidora TV 1.1.0
 
-- Side menu: no more strip of the background picture showing beside it on Home (the slow zoom on the banner picture now stays inside its frame, and the folded menu is solid).
+- Updates itself: checks torusapps.com every day, downloads the new version, checks it against the signed list and the app's own signing key, and installs it keeping everything (core/SelfUpdate.kt, core/ApkSigner.kt, ui/Update.kt, UpdateWorker every 12 h).
+- First time only, the TV asks to allow Vidora TV under Install unknown apps (the Update button opens that screen). Android 12+: installs while Vidora TV isn't in use, no tap. Android 10/11: a one-tap Update box.
+- Settings › About: Update now with download progress, and Install updates by themselves (on by default).
 
 Installs over the earlier version and keeps everything.
