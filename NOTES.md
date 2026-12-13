@@ -1,6 +1,6 @@
-Vidora TV 1.1.1
+Vidora TV 1.1.2
 
-- New app icon: the play button now sits above a teal TV tag, matching the other Torus TV apps (Swarm TV, Torus TV Browser).
-- The themed (one-colour) icon on Android 13 and later, and the Vidora TV channel logo on the TV home screen, have the TV tag too.
+- When one video ends and the next starts, the row of related videos no longer stays on screen over the new video. Each video now starts on a clear screen.
+- The related row (press Down while watching) now fades away by itself after 15 seconds without a remote press, like the controls do.
 
 Installs over the earlier version and keeps everything.
