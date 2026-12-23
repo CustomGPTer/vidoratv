@@ -54,6 +54,7 @@ Vidora for the big screen: profiles, Kids mode, 4K and HDR, sixteen themes and a
 
 - **Official download:** [torusapps.com/vidoratv](https://torusapps.com/vidoratv/), where you confirm you have read the note above before the APK downloads.
 - **Needs:** Android 10 or later. **Works on:** Android TV.
+- **Update box:** When a new version is out on torusapps.com, a box offers Update now or Later. Update now downloads it, checks it is genuine and installs it; Later asks again the next time the app is opened.
 - **Updates:** the free [Torus Apps](https://torusapps.com/torusapps/) app installs every Torus app and keeps them up to date.
 
 ## Privacy
