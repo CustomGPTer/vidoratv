@@ -1,5 +1,5 @@
-Vidora TV 1.1.9: Back on the phone remote works on the newest TVs.
+## Vidora TV 1.1.10
 
-- On TVs running Android 16, the Back button on your phone's remote now goes back. Before, it did nothing. The TV's own remote was never affected.
+- Right on the last video in a row now stays there. It used to jump to a button at the top of the screen, on Home and on your playlists in the Library.
 
 Installs over the earlier version and keeps everything.
